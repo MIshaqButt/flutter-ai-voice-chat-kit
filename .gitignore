@@ -1,0 +1,7 @@
+.dart_tool/
+.packages
+build/
+.DS_Store
+*.iml
+config.bat
+node_modules
